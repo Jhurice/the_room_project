@@ -1,0 +1,16 @@
+.contenedor{
+    width: 100%;
+    padding: 20px 6%;
+}
+.img-fondo{
+    width: 88%;
+    background-image: url("/Imagen.jpg");
+        height: 344px;
+}
+.botonTrial{
+    background-color: #E50000;
+    padding: 18px 24px;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 18px;
+}
